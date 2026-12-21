@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-desk font-sans text-paper;
+  background-image: radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px); background-size: 22px 22px; }
+:focus-visible { outline: 3px solid theme(colors.butter); outline-offset: 2px; }
+@media (pointer: fine) { .has-cursor, .has-cursor * { cursor: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,0 +1,91 @@
+{
+  "name": "Rakesh Sardar",
+  "headline": "Full-stack developer in Kolkata, working with the MERN stack and cloud tools",
+  "bio": "I build web applications across the stack with React, Node.js, Java, Python and SQL. Recent work includes a Car Rental System (React and Spring Boot) and a Travel Booking System (Java EE). I’m also learning AWS and cloud-native development.",
+  "location": "Kolkata, West Bengal, India",
+  "email": "rakesh374@outlook.com",
+  "github": "https://github.com/rakes-dev",
+  "linkedin": "https://www.linkedin.com/in/rakesh-sardar-763a40217",
+  "resume": "/resume.pdf",
+  "experience": [
+    {
+      "title": "Ecommerce Store Developer",
+      "org": "Madhues",
+      "start": "2024-10",
+      "period": "Oct 2024 to present",
+      "details": [
+        "Customized and managed a Shopify-based store",
+        "Created product collections, categories and merchandising layouts",
+        "Optimized theme design and storefront appearance",
+        "Improved the browsing experience",
+        "Maintained store content, visuals and product data"
+      ]
+    },
+    {
+      "title": "Virtual Customer Service",
+      "org": "Amazon",
+      "start": "2023-07",
+      "period": "Jul 2023",
+      "details": [
+        "Worked as a customer service agent on a one-month fixed-term contract"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Master of Computer Applications",
+      "org": "RCC Institute of Information Technology",
+      "start": "2024-10",
+      "period": "2024 to 2026",
+      "details": [
+        "Computer software engineering. Results awaited."
+      ]
+    },
+    {
+      "title": "Bachelor of Computer Applications",
+      "org": "Techno India Institute of Information Technology",
+      "start": "2021-06",
+      "period": "2021 to 2024",
+      "details": [
+        "CGPA 8.2"
+      ]
+    }
+  ],
+  "certifications": [
+    "Programming for Everybody (Getting Started with Python)",
+    "AWS Educate Introduction to Cloud 101",
+    "Industrial Training Programme in ML with Python",
+    "Google IT Support Specialization",
+    "Implement CI/CD Pipelines on Google Cloud Skill Badge"
+  ],
+  "skillGroups": [
+    {
+      "title": "Languages",
+      "items": [
+        "C",
+        "Java",
+        "Python",
+        "Go",
+        "SQL"
+      ]
+    },
+    {
+      "title": "Web development",
+      "items": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "Express",
+        "Spring Boot"
+      ]
+    },
+    {
+      "title": "Data, cloud and AI",
+      "items": [
+        "MongoDB",
+        "AWS",
+        "AI/ML"
+      ]
+    }
+  ]
+}
