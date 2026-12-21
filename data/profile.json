@@ -85,6 +85,12 @@
         "AWS",
         "AI/ML"
       ]
+    },
+    {
+      "title": "DevOps",
+      "items": [
+        "Docker CI/CD Pipeline"
+      ]
     }
   ]
 }
