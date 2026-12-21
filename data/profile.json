@@ -1,8 +1,7 @@
 {
   "name": "Rakesh Sardar",
   "headline": "Full-stack developer in Kolkata, working with the MERN stack and cloud tools",
-  "bio": "I build web applications across the stack with React, Node.js, Java, Python and SQL. Recent work includes a Car Rental System (React and Spring Boot) and a Travel Booking System (Java EE). I’m also learning AWS and cloud-native development.",
-  "location": "Kolkata, West Bengal, India",
+  "bio": "I build web applications across the stack with React, Next.js, Node.js, Java, Python and SQL. My work includes FieldForce Pro, a field operations dashboard; SI Worklog, a PWA for custom measurement records; a Shopify store for Madhues; and CRISP, a team-built AI surveillance prototype. I’m eager to go deeper into AI/ML and cloud-native development.",  "location": "Kolkata, West Bengal, India",
   "email": "rakesh374@outlook.com",
   "github": "https://github.com/rakes-dev",
   "linkedin": "https://www.linkedin.com/in/rakesh-sardar-763a40217",
