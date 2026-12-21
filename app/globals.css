@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+:root { --sans: "Trebuchet MS", "Segoe UI", sans-serif; --mono: "Courier New", monospace; }
 html { scroll-behavior: smooth; }
 body { @apply bg-desk font-sans text-paper;
   background-image: radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px); background-size: 22px 22px; }
