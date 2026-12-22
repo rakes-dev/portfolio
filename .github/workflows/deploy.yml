@@ -18,5 +18,9 @@ jobs:
           BASE_PATH: /portfolio
           GIT_HUB_TOKEN: ${{ secrets.GIT_HUB_TOKEN }}
       - uses: actions/upload-pages-artifact@v5
-        with: { path: out }
+        with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out
       - uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
